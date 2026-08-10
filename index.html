@@ -6,6 +6,17 @@
   <meta name="theme-color" content="#f5f7fb">
   <meta name="description" content="Логопедическая игра Мемо для автоматизации звука Р">
   <title>Мемо — звук Р</title>
+
+  <!-- VK Mini Apps: обязательная инициализация. В обычном браузере игра тоже работает. -->
+  <script src="https://unpkg.com/@vkontakte/vk-bridge@2.15.11/dist/browser.min.js"></script>
+  <script>
+    if (window.vkBridge) {
+      window.vkBridge.send('VKWebAppInit').catch(function (error) {
+        console.warn('VK Bridge init skipped outside VK:', error);
+      });
+    }
+  </script>
+
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
