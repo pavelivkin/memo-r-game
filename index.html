@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f7fb">
+  <meta name="description" content="Логопедическая игра Мемо для автоматизации звука Р">
+  <title>Мемо — звук Р</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="badge">Логопедическая игра</div>
+      <h1>Мемо: звук <span class="r-letter">Р</span></h1>
+      <p>Найди одинаковые пары и чётко произнеси каждое слово.</p>
+    </header>
+
+    <section class="panel controls">
+      <label class="field">
+        <span>Позиция звука</span>
+        <select id="mode">
+          <option value="all">Все слова</option>
+          <option value="start">Р в начале</option>
+          <option value="middle">Р в середине</option>
+          <option value="end">Р ближе к концу</option>
+        </select>
+      </label>
+
+      <div class="buttons">
+        <button id="restart" class="primary" type="button">🔄 Новая игра</button>
+        <button id="speakAll" class="secondary" type="button">🔊 Послушать слова</button>
+      </div>
+
+      <div class="stats">
+        <div><span>Ходы</span><strong id="moves">0</strong></div>
+        <div><span>Пары</span><strong><span id="pairs">0</span>/<span id="total">0</span></strong></div>
+        <div><span>Рекорд</span><strong id="best">—</strong></div>
+      </div>
+
+      <p class="hint">
+        Открой карточку и назови картинку. Нажми на открытую карточку ещё раз,
+        чтобы услышать слово.
+      </p>
+    </section>
+
+    <section id="game" class="game" aria-label="Игра мемо"></section>
+
+    <section id="win" class="panel win" hidden>
+      <div class="win-emoji">🎉</div>
+      <h2>Все пары найдены!</h2>
+      <p>Отличная работа. Повтори слова ещё один раз.</p>
+      <button id="playAgain" class="primary" type="button">Сыграть ещё</button>
+    </section>
+
+    <section class="panel practice">
+      <span class="practice-label">Слово для закрепления</span>
+      <div id="practiceWord" class="practice-word">
+        <span class="r-letter">Р-р-р!</span>
+      </div>
+      <button id="practiceSpeak" class="secondary" type="button">🔊 Произнести</button>
+    </section>
+
+    <footer>
+      Игра для автоматизации звука Р
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
